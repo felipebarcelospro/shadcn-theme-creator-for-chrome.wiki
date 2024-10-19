@@ -1,5 +1,3 @@
-# 📋 Introduction to ShadCN Theme Creator
-
 ShadCN Theme Creator for Chrome is a powerful and innovative Chrome extension that revolutionizes the way you customize ShadCN UI themes. This tool allows for real-time customization of ShadCN UI themes directly in your browser, providing an unprecedented level of flexibility and efficiency in your web development workflow.
 
 ## Origin Story
